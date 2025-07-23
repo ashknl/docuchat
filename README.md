@@ -19,11 +19,9 @@ CLOUDFLARE_SECRET_ACCESS_KEY=
 OPENAI_API_KEY=
 ```
 
-Weaviate is an open source vector database where the documents are vectorized and indexed. You can install it locally or use their [free cloud](https://console.weaviate.cloud/).
+This tool uses the [Weaviate](https://weaviate.cloud) vector store for indexing and storing the vector embeddings which are then used by the LLM for answering queries. Set it up locally or start a free cluster.
 
-Cloudflare R2 is a object storage solution compatible with AWS S3. They have a free tier of 10gb. [More info](https://www.cloudflare.com/products/r2/)
-
-Signup for an OpenAI API key [here](https://platform.openai.com/)
+Also sign up for cloudflare and OpenAI (or another openai compatible) API.
 
 1. Start the tool
 
