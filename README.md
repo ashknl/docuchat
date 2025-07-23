@@ -1,36 +1,10 @@
-# Chat with documents using LLM
+# Docuchat
+Docuchat allows you to chat with your documents with your LLM api.
 
-This is a Bellingcat [hackathon](https://www.bellingcat.com/april-hackathon-announcement-mar-2023/) submission
+## Usage and Installation
+Clone the repo then:
 
-## Team Members
-
-[Radu Ciocan](https://www.linkedin.com/in/ciocan/) - code
-
-[Ana State](https://www.linkedin.com/in/anastate/) - design
-
-## Tool Description
-
-A chat interface that allows users to upload PDF/DOCX documents and and chat with them using ChatGPT as the large language model.
-
-https://user-images.githubusercontent.com/4984377/233852126-6828f7b6-cfc3-485c-a893-c2ce9e6b345f.mp4
-
-## Installation
-
-1. Make sure you ave installed Node v18 or later
-2. Download the tool's repository using the command:
-
-```bash
-git clone git@github.com:ciocan/langchain-chat-with-documents.git
-```
-
-3. Move to the tool's directory and install the tool
-
-```bash
-cd langchain-chat-with-documents
-npm install
-```
-
-4. Copy the .env.example into .env file and add the following variables:
+1. Copy the .env.example into .env file and add the following variables:
 
 ```bash
 WEAVIATE_HOST= # do not use https:// just the domain like bellingcat-xxx.weaviate.network
@@ -67,10 +41,6 @@ This is a [T3 Stack](https://create.t3.gg/) project bootstrapped with `create-t3
 
 Additional libraries:
 
-- [Zustand](https://github.com/pmndrs/zustand) - Used for state management
-- [Mantine UI](https://mantine.dev) - Used for awesome UI components
-- [LangChain](https://js.langchain.com/docs/) - Used for interacting with the LLM model (OpenAI)
-
-## High Level Architecture
-
-![architecture](https://user-images.githubusercontent.com/4984377/233864756-ae1fc84b-2c64-490f-892f-022bd1c1a8b7.png)
+- [Zustand](https://github.com/pmndrs/zustand)
+- [Mantine UI](https://mantine.dev)
+- [LangChain](https://js.langchain.com/docs/)
